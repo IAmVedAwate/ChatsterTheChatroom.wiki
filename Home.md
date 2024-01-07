@@ -1,0 +1,4 @@
+Welcome to the ChatsterTheChatroom wiki!
+This project is a real-time chat application built using Node.js and React. It allows users to log in, communicate in real-time with friends, and see their online status and typing indicators. The application uses SQLite3 Database for data storage between the server and the client. Users can send and receive messages instantly, and the chat interface updates dynamically without the need to refresh the page. Additionally, the system periodically updates the chat history, ensuring users receive the latest messages seamlessly."
+
+Feel free to customize it further based on the specific features and functionalities of your project!
